@@ -3,7 +3,7 @@
 
 package:
   name: r-marquee
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 4063b45896f7e32d5ef381c405a3553060aa883bd3cce6ea59d9397f053451aa
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
